@@ -53,14 +53,14 @@ class GeminiDocumentCornerDetector {
         private const val MODEL_NAME = "gemini-2.5-flash"
         private const val API_ENDPOINT =
             "https://generativelanguage.googleapis.com/v1beta/models/$MODEL_NAME:generateContent"
-        private const val PLACEHOLDER_KEY = "PASTE_YOUR_GEMINI_API_KEY_HERE"
+        private const val PLACEHOLDER_KEY = "AQ.Ab8RN6KbEEQ4JNISk8KbzAStMYZMMokA4UPg7Iq3E-CCey6U9Q"
         private const val AI_INPUT_MAX_DIM = 1024
         private const val CONNECT_TIMEOUT_MS = 15_000
         private const val READ_TIMEOUT_MS = 30_000
         private const val OVERALL_TIMEOUT_MS = 35_000L
 
         // >>> PASTE YOUR GEMINI API KEY ON THE LINE BELOW FOR STANDALONE APK BUILDS <<<
-        const val GEMINI_API_KEY: String = "PASTE_YOUR_GEMINI_API_KEY_HERE"
+        const val GEMINI_API_KEY: String = "AQ.Ab8RN6KbEEQ4JNISk8KbzAStMYZMMokA4UPg7Iq3E-CCey6U9Q"
 
         fun resolveApiKey(
             directKey: String = GEMINI_API_KEY,
